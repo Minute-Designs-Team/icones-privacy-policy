@@ -1,6 +1,6 @@
 # Icones CRM Privacy Policy
 
-Public privacy policy for the **Icones CRM** mobile app (Google Play listing: **ICONES**), published by Minute Designs.
+Public privacy policy for the **Icones CRM** mobile app (Google Play listing: **ICONES ERP**), published by Minute Designs.
 
 ## Play Store privacy policy URL
 
